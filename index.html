@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水彩イラストの地図アプリ｜カシオリ・テシゴト・ペコペコ・フォトジェニ</title>
+<meta name="description" content="お菓子、伝統工芸、ご当地グルメ、撮影スポット。全国47都道府県の行きたくなる場所を、水彩イラストのピンで探せるiPhoneアプリの紹介ページです。">
+<meta property="og:title" content="地図をひらくと、絵がならんでいる。">
+<meta property="og:description" content="お菓子、手仕事、ごはん、撮影スポット。水彩イラストで行き先をえらぶ、iPhoneの地図アプリ。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://soshilow.github.io/map-apps/images/og.jpg">
+<meta property="og:url" content="https://soshilow.github.io/map-apps/">
+<link rel="canonical" href="https://soshilow.github.io/map-apps/">
+<link rel="alternate" hreflang="ja" href="https://soshilow.github.io/map-apps/">
+<link rel="alternate" hreflang="en" href="https://soshilow.github.io/map-apps/en/">
+<link rel="alternate" hreflang="x-default" href="https://soshilow.github.io/map-apps/en/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#a9d9e2">
+<link rel="icon" href="images/icon-pekopeko.jpg">
+<link rel="apple-touch-icon" href="images/icon-pekopeko.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top"><img src="images/icon-kashiori.jpg" alt=""><img src="images/icon-teshigoto.jpg" alt=""><img src="images/icon-pekopeko.jpg" alt=""><img src="images/icon-photogeni.jpg" alt=""></a>
+  <nav>
+    <a href="#kashiori">カシオリ</a><a href="#teshigoto">テシゴト</a><a href="#pekopeko">ペコペコ</a><a href="#photogeni">フォトジェニ</a>
+  </nav>
+  <a class="lang" href="en/index.html" lang="en" hreflang="en">English</a>
+  <a class="get" href="#get">アプリを入手</a>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="lead">
+    <h1>地図をひらくと、<br>絵がならんでいる。</h1>
+    <p>お菓子、手仕事、ごはん、撮影スポット。<span class="nb">47都道府県</span>の行きたくなる場所を、水彩イラストのピンで探せる<span class="nb">iPhoneアプリ</span>です。</p>
+  </div>
+  <div class="tabs" role="group" aria-label="地図に出すアプリをえらぶ">
+    <button data-k="k" aria-pressed="false"><img src="images/kashiori.png" alt=""><b>お菓子</b><span>カシオリ</span></button>
+    <button data-k="t" aria-pressed="false"><img src="images/teshigoto.png" alt=""><b>手仕事</b><span>テシゴト</span></button>
+    <button data-k="p" aria-pressed="false"><img src="images/pekopeko.png" alt=""><b>ごはん</b><span>ペコペコ</span></button>
+    <button data-k="f" aria-pressed="false"><img src="images/photogeni.png" alt=""><b>絶景</b><span>フォトジェニ</span></button>
+  </div>
+  <div class="map" id="map"><canvas id="land" aria-hidden="true"></canvas></div>
+  <article class="place" id="place">
+    <img alt="" width="460" height="460">
+    <div><small></small><h2></h2><p></p><a></a></div>
+  </article>
+</section>
+
+<section class="app k" id="kashiori">
+  <div class="in">
+    <div class="txt">
+      <div class="who"><img class="chara" src="images/kashiori.png" alt="カシオリのキャラクター、三色だんご"><b>カシオリ</b></div>
+      <h2>旅先のおやつは、絵でえらぶ。</h2>
+      <p>和菓子の老舗、昔ながらの洋菓子、パティスリー、甘味処。地図にならぶのは、お店の看板菓子を描いた水彩画です。眺めているうちに、次の行き先が決まります。</p>
+      <ul>
+        <li><b>買いのがさない</b>行列や売り切れにそなえる買い方のコツと、日持ちの目安がわかります。</li>
+        <li><b>画面を見せて注文</b>お菓子と個数をえらんで、店員さんに見せるだけ。</li>
+        <li><b>手みやげに迷わない</b>47都道府県の定番みやげ201品を、県ごとに見られます。</li>
+      </ul>
+      <div class="cta"><a class="store" href="https://apps.apple.com/jp/app/id6846716765">App Storeで無料で入手</a><p>全国<strong>566</strong>店を掲載</p></div>
+    </div>
+    <div class="phones three">
+      <div class="ph"><img src="images/shots/k-detail.jpg" alt="甘味処の看板商品、隠れた名物、購入のコツを紹介する画面" loading="lazy"></div>
+      <div class="ph"><img src="images/shots/k-map.jpg" alt="お菓子のイラストがピンになった浅草周辺の地図の画面" loading="lazy"></div>
+      <div class="ph"><img src="images/shots/k-staff.jpg" alt="「豆かん」を2つください。と大きく表示した、店員さんに見せる画面" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="app t" id="teshigoto">
+  <div class="in">
+    <div class="deck">
+      <div class="cards" id="cards"></div>
+      <div class="ops"><button id="want">行きたい</button><button id="next">次のカード</button></div>
+      <p id="saved" aria-live="polite">アプリの「周辺カード」を、ここでためせます。左にめくると「行きたい」に入ります。</p>
+    </div>
+    <div class="txt">
+      <div class="who"><img class="chara" src="images/teshigoto.png" alt="テシゴトのキャラクター、手まり"><b>テシゴト</b></div>
+      <h2>日本の手仕事に、<br>会いに行こう。</h2>
+      <p>焼き物、染織、漆器、刃物、和紙、ガラス。全国の工房と名店を、11のジャンルから探せます。旅先の近くにいる作り手が、カードをめくるように見つかります。</p>
+      <ul>
+        <li><b>近くの名品を1枚ずつ</b>いまいる場所のまわりを、カードでめくって見比べられます。</li>
+        <li><b>えらび方までわかる</b>看板の品と隠れた逸品、訪ねるときのコツを紹介しています。</li>
+        <li><b>海外の友人にも</b>日本語、英語、中国語（繁体字・簡体字）、韓国語で使えます。</li>
+      </ul>
+      <div class="cta"><a class="store" href="https://apps.apple.com/jp/app/id6851095503">App Storeで無料で入手</a><p>工房と名店<strong>611</strong>件を掲載</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="app p" id="pekopeko">
+  <div class="in">
+    <div class="txt">
+      <div class="who"><img class="chara" src="images/pekopeko.png" alt="ペコペコのキャラクター、おにぎり"><b>ペコペコ</b></div>
+      <h2>おなかがすいたら、<br>地図をひらこう。</h2>
+      <p>ラーメン、丼、大衆食堂、ドライブイン。その土地の人が通うお店と、知らないと素通りしてしまう名物料理が見つかります。</p>
+      <ul>
+        <li><b>土地メシ図鑑</b>各地の名物料理と惣菜1,100品。食べ方のコツや旬もわかります。</li>
+        <li><b>頼み方で困らない</b>地元の注文のコツと、店員さんに見せるカードつき。</li>
+        <li><b>食べた記録が絵になる</b>「行った！」を押すと、メシ帖のイラストが色づきます。</li>
+      </ul>
+      <div class="cta"><a class="store" href="https://apps.apple.com/jp/app/id6850228386">App Storeで無料で入手</a><p>お店<strong>2,300</strong>軒以上を掲載</p></div>
+    </div>
+    <div class="book">
+      <h3>メシ帖</h3><p id="ate" aria-live="polite">絵を押すと、色がつきます</p>
+      <div id="stamps"></div>
+    </div>
+  </div>
+</section>
+
+<section class="app f" id="photogeni">
+  <div class="in">
+    <div class="txt">
+      <div class="who"><img class="chara" src="images/photogeni.png" alt="フォトジェニのキャラクター、カメラを下げた富士山"><b>フォトジェニ</b></div>
+      <h2>行く場所も、時間も、<br>構図も決まる。</h2>
+      <p>絶景、城、橋、夜景、レトロな町並み。全国の撮影スポットを、ねらいの一枚と撮り方のコツつきで紹介します。</p>
+      <ul>
+        <li><b>光の時間に間にあう</b>その場所の、今日の日の出と日の入りがわかります。</li>
+        <li><b>いま見ごろがわかる</b>季節に合う場所には印がつきます。</li>
+        <li><b>準備で迷わない</b>おすすめのレンズ、三脚やドローンの可否、駐車場の目安つき。</li>
+      </ul>
+      <div class="cta"><span class="soon">App Store 公開準備中</span><p>撮影スポット<strong>1,334</strong>か所を収録予定</p></div>
+    </div>
+    <div class="phones three">
+      <div class="ph"><img src="images/shots/f-card.jpg" alt="大石公園の水彩画と撮り方のコツが載ったカードの画面" loading="lazy"></div>
+      <div class="ph"><img src="images/shots/f-map.jpg" alt="富士山のまわりの撮影スポットがイラストでならぶ地図の画面" loading="lazy"></div>
+      <div class="ph"><img src="images/shots/f-detail.jpg" alt="今日の日の出と日の入り、ねらいの一枚を紹介する画面" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="easy">
+  <h2>入れたら、すぐ使えます。</h2>
+  <dl>
+    <div><dt>会員登録なし</dt><dd>メールアドレスもパスワードもいりません。ひらいたら、もう地図です。</dd></div>
+    <div><dt>広告なし</dt><dd>地図とイラストだけの、静かな画面です。</dd></div>
+    <div><dt>記録は手元だけ</dt><dd>位置情報も「行きたい」の記録も、開発者には送られません。</dd></div>
+  </dl>
+</section>
+
+<section class="last" id="get">
+  <h2>きょうは、どれで出かけますか。</h2>
+  <p class="hint">iPhoneのカメラでQRコードを読みとると、App Storeがひらきます。</p>
+  <div class="four">
+    <article><img class="chara" src="images/kashiori.png" alt=""><h3>カシオリ</h3><p>甘いものが食べたい日に</p><img class="qr" src="images/qr-kashiori.png" alt="カシオリのApp StoreのQRコード"><a class="store" href="https://apps.apple.com/jp/app/id6846716765" aria-label="カシオリをApp Storeで入手">無料で入手</a><small>iOS 18以降</small></article>
+    <article><img class="chara" src="images/teshigoto.png" alt=""><h3>テシゴト</h3><p>いい道具に出会う日に</p><img class="qr" src="images/qr-teshigoto.png" alt="テシゴトのApp StoreのQRコード"><a class="store" href="https://apps.apple.com/jp/app/id6851095503" aria-label="テシゴトをApp Storeで入手">無料で入手</a><small>iOS 18以降</small></article>
+    <article><img class="chara" src="images/pekopeko.png" alt=""><h3>ペコペコ</h3><p>何を食べようか迷う日に</p><img class="qr" src="images/qr-pekopeko.png" alt="ペコペコのApp StoreのQRコード"><a class="store" href="https://apps.apple.com/jp/app/id6850228386" aria-label="ペコペコをApp Storeで入手">無料で入手</a><small>iOS 26以降</small></article>
+    <article><img class="chara" src="images/photogeni.png" alt=""><h3>フォトジェニ</h3><p>カメラと出かける日に</p><div class="qr wait">もうすぐ<br>公開します</div><span class="soon">公開準備中</span><small>iOS 26以降</small></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>掲載情報は公開情報をもとにした目安です。営業時間や料金、原材料などは、お出かけ前に最新の情報をご確認ください。地図の表示には通信が必要です。このページのイラストと画面は、アプリに収録しているものです。</p>
+  <ul>
+    <li><a href="https://soshilow.github.io/kashiori-support/">カシオリのサポート・プライバシー</a></li>
+    <li><a href="https://soshilow.github.io/teshigoto/">テシゴトのサポート・プライバシー</a></li>
+    <li><a href="https://soshilow.github.io/pekopeko/support.html">ペコペコのサポート</a></li>
+    <li><a href="https://soshilow.github.io/pekopeko/privacy.html">ペコペコのプライバシー</a></li>
+    <li><a href="mailto:soshiro.app@gmail.com">お問い合わせ soshiro.app@gmail.com</a></li>
+  </ul>
+  <p>© 2026 soshiro　App Store、iPhoneはApple Inc.の商標です。</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

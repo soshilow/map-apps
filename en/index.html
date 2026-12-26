@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watercolor maps of Japan | kashiori, teshigoto, PekoPeko, PhotoGeni</title>
+<meta name="description" content="iPhone apps for finding Japanese sweets, craft workshops, local food and photo spots across all 47 prefectures, with a watercolor illustration for every place.">
+<meta property="og:title" content="A map of Japan, painted in watercolor.">
+<meta property="og:description" content="Sweets, crafts, local food and photo spots. iPhone map apps that let you choose where to go by picture.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://soshilow.github.io/map-apps/images/og-en.jpg">
+<meta property="og:url" content="https://soshilow.github.io/map-apps/en/">
+<link rel="canonical" href="https://soshilow.github.io/map-apps/en/">
+<link rel="alternate" hreflang="ja" href="https://soshilow.github.io/map-apps/">
+<link rel="alternate" hreflang="en" href="https://soshilow.github.io/map-apps/en/">
+<link rel="alternate" hreflang="x-default" href="https://soshilow.github.io/map-apps/en/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#a9d9e2">
+<link rel="icon" href="../images/icon-pekopeko.jpg">
+<link rel="apple-touch-icon" href="../images/icon-pekopeko.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top" aria-label="Back to top"><img src="../images/icon-kashiori.jpg" alt=""><img src="../images/icon-teshigoto.jpg" alt=""><img src="../images/icon-pekopeko.jpg" alt=""><img src="../images/icon-photogeni.jpg" alt=""></a>
+  <nav>
+    <a href="#kashiori">kashiori</a><a href="#teshigoto">teshigoto</a><a href="#pekopeko">PekoPeko</a><a href="#photogeni">PhotoGeni</a>
+  </nav>
+  <a class="lang" href="../index.html" lang="ja" hreflang="ja">日本語</a>
+  <a class="get" href="#get">Get the apps</a>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="lead">
+    <h1>A map of Japan,<br>painted in watercolor.</h1>
+    <p>Sweets, crafts, local food and photo spots. These iPhone apps cover all 47 prefectures, and every pin on the map is a picture of what you’ll find there.</p>
+  </div>
+  <div class="tabs" role="group" aria-label="Choose which app to show on the map">
+    <button data-k="k" aria-pressed="false"><img src="../images/kashiori.png" alt=""><b>Sweets</b><span>kashiori</span></button>
+    <button data-k="t" aria-pressed="false"><img src="../images/teshigoto.png" alt=""><b>Crafts</b><span>teshigoto</span></button>
+    <button data-k="p" aria-pressed="false"><img src="../images/pekopeko.png" alt=""><b>Local food</b><span>PekoPeko</span></button>
+    <button data-k="f" aria-pressed="false"><img src="../images/photogeni.png" alt=""><b>Views</b><span>PhotoGeni</span></button>
+  </div>
+  <div class="map" id="map"><canvas id="land" aria-hidden="true"></canvas></div>
+  <article class="place" id="place">
+    <img alt="" width="460" height="460">
+    <div><small></small><h2></h2><p></p><a></a></div>
+  </article>
+</section>
+
+<section class="app k" id="kashiori">
+  <div class="in">
+    <div class="txt">
+      <div class="who"><img class="chara" src="../images/kashiori.png" alt="The kashiori character, a three-color dango skewer"><b>kashiori</b></div>
+      <h2>Pick your next sweet by its picture.</h2>
+      <p>Long-established wagashi shops, old-school cake shops, patisseries and traditional tea rooms. Each pin shows the sweet that made the shop’s name, so one look at the map tells you where to stop.</p>
+      <ul>
+        <li><b>Order without Japanese</b>Choose the sweet and how many you want, then show your screen to the staff.</li>
+        <li><b>Get there before it sells out</b>Tips on queues and timing, plus how long each sweet keeps.</li>
+        <li><b>Bring home the right gift</b>Browse 201 classic souvenir sweets, prefecture by prefecture.</li>
+      </ul>
+      <div class="cta"><a class="store" href="https://apps.apple.com/app/id6846716765">Get it free on the App Store</a><p><strong>566</strong>shops across Japan</p></div>
+    </div>
+    <div class="phones three">
+      <div class="ph"><img src="../images/shots/k-detail-en.jpg" alt="Shop page with its signature sweet, hidden favorite and buying tips" loading="lazy"></div>
+      <div class="ph"><img src="../images/shots/k-map-en.jpg" alt="Map of Asakusa, Tokyo, with sweets as illustrated pins" loading="lazy"></div>
+      <div class="ph"><img src="../images/shots/k-staff-en.jpg" alt="Order written in large Japanese text to show to shop staff" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="app t" id="teshigoto">
+  <div class="in">
+    <div class="deck">
+      <div class="cards" id="cards"></div>
+      <div class="ops"><button id="want">Want to go</button><button id="next">Next card</button></div>
+      <p id="saved" aria-live="polite">Try the app’s Nearby Cards right here. Swipe left to save a place to your list.</p>
+    </div>
+    <div class="txt">
+      <div class="who"><img class="chara" src="../images/teshigoto.png" alt="The teshigoto character, a temari thread ball"><b>teshigoto</b></div>
+      <h2>Meet the makers of Japan.</h2>
+      <p>Pottery, textiles, lacquerware, knives, washi paper, glass. Find workshops and shops in 11 kinds of craft, and flip through the ones close to where you’re staying.</p>
+      <ul>
+        <li><b>See what’s nearby, one card at a time</b>Compare the places around you and save the ones you like.</li>
+        <li><b>Know what to look for</b>Signature works, hidden gems and advice on how to choose.</li>
+        <li><b>Ask in Japanese</b>Show a ready-made phrase to order, have a gift wrapped or pay by card.</li>
+      </ul>
+      <div class="cta"><a class="store" href="https://apps.apple.com/app/id6851095503">Get it free on the App Store</a><p><strong>611</strong>workshops and shops</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="app p" id="pekopeko">
+  <div class="in">
+    <div class="txt">
+      <div class="who"><img class="chara" src="../images/pekopeko.png" alt="The PekoPeko character, a rice ball"><b>PekoPeko</b></div>
+      <h2>Hungry? Open the map.</h2>
+      <p>“Peko peko” is what your stomach says when it’s empty. Find the ramen counters, rice bowls, neighborhood diners and roadside drive-ins that locals go back to, and the regional dishes you’d otherwise walk past.</p>
+      <ul>
+        <li><b>Local Eats Guide</b>1,100 regional dishes, with how to eat them and when they’re in season.</li>
+        <li><b>Order like a local</b>Ordering tips for each place, plus a card in Japanese to show the staff.</li>
+        <li><b>Color in your trip</b>Tap “Been there!” and the picture in your Food Log turns to color.</li>
+      </ul>
+      <div class="cta"><a class="store" href="https://apps.apple.com/app/id6850228386">Get it free on the App Store</a><p>Over<strong>2,300</strong>places to eat</p></div>
+    </div>
+    <div class="book">
+      <h3>Food Log</h3><p id="ate" aria-live="polite">Tap to color it in</p>
+      <div id="stamps"></div>
+    </div>
+  </div>
+</section>
+
+<section class="app f" id="photogeni">
+  <div class="in">
+    <div class="txt">
+      <div class="who"><img class="chara" src="../images/photogeni.png" alt="The PhotoGeni character, Mount Fuji wearing a camera"><b>PhotoGeni</b></div>
+      <h2>Know where to stand, and when.</h2>
+      <p>Coastlines, castles, bridges, night views and retro streets. Each photo spot comes with the shot to aim for and advice on how to take it.</p>
+      <ul>
+        <li><b>Be there for the light</b>Today’s sunrise and sunset times for every spot.</li>
+        <li><b>See what’s in season</b>Places at their best right now are marked.</li>
+        <li><b>Pack the right gear</b>Suggested lenses, tripod and drone rules, and parking notes.</li>
+      </ul>
+      <div class="cta"><span class="soon">Coming to the App Store</span><p><strong>1,334</strong>photo spots planned</p></div>
+    </div>
+    <div class="phones three">
+      <div class="ph"><img src="../images/shots/f-card-en.jpg" alt="Card with a watercolor of a photo spot near Mount Fuji and shooting tips" loading="lazy"></div>
+      <div class="ph"><img src="../images/shots/f-map-en.jpg" alt="Map around Mount Fuji filled with illustrated photo spots" loading="lazy"></div>
+      <div class="ph"><img src="../images/shots/f-detail-en.jpg" alt="Oishi Park page with today’s sunrise and sunset and the shot to aim for" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="easy">
+  <h2>Ready as soon as you install.</h2>
+  <dl>
+    <div><dt>No account</dt><dd>No email, no password. Open the app and you’re on the map.</dd></div>
+    <div><dt>No ads</dt><dd>Just the map and the illustrations.</dd></div>
+    <div><dt>Your records stay with you</dt><dd>Your location and saved places are never sent to the developer.</dd></div>
+  </dl>
+</section>
+
+<section class="last" id="get">
+  <h2>Which one are you taking today?</h2>
+  <p class="hint">Scan a QR code with your iPhone camera to open the App Store.</p>
+  <div class="four">
+    <article><img class="chara" src="../images/kashiori.png" alt=""><h3>kashiori</h3><p>For a sweet tooth</p><img class="qr" src="../images/qr-kashiori-en.png" alt="QR code for kashiori on the App Store"><a class="store" href="https://apps.apple.com/app/id6846716765" aria-label="Get kashiori on the App Store">Get it free</a><small>iOS 18 or later</small></article>
+    <article><img class="chara" src="../images/teshigoto.png" alt=""><h3>teshigoto</h3><p>For things made well</p><img class="qr" src="../images/qr-teshigoto-en.png" alt="QR code for teshigoto on the App Store"><a class="store" href="https://apps.apple.com/app/id6851095503" aria-label="Get teshigoto on the App Store">Get it free</a><small>iOS 18 or later</small></article>
+    <article><img class="chara" src="../images/pekopeko.png" alt=""><h3>PekoPeko</h3><p>For an empty stomach</p><img class="qr" src="../images/qr-pekopeko-en.png" alt="QR code for PekoPeko on the App Store"><a class="store" href="https://apps.apple.com/app/id6850228386" aria-label="Get PekoPeko on the App Store">Get it free</a><small>iOS 26 or later</small></article>
+    <article><img class="chara" src="../images/photogeni.png" alt=""><h3>PhotoGeni</h3><p>For camera days</p><div class="qr wait">Almost<br>ready</div><span class="soon">Coming soon</span><small>iOS 26 or later</small></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Listings are a guide based on public information. Please check current hours, prices and ingredients before you visit. If you have allergies or dietary restrictions, confirm with the shop. Maps need an internet connection. Some shop descriptions in kashiori are in Japanese only. The illustrations and screens on this page come from the apps.</p>
+  <ul>
+    <li><a href="https://soshilow.github.io/kashiori-support/">kashiori support and privacy</a></li>
+    <li><a href="https://soshilow.github.io/teshigoto/">teshigoto support and privacy</a></li>
+    <li><a href="https://soshilow.github.io/pekopeko/support.html">PekoPeko support</a></li>
+    <li><a href="https://soshilow.github.io/pekopeko/privacy.html">PekoPeko privacy</a></li>
+    <li><a href="mailto:soshiro.app@gmail.com">Contact soshiro.app@gmail.com</a></li>
+  </ul>
+  <p>© 2026 soshiro. App Store and iPhone are trademarks of Apple Inc.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="data.js"></script>
+<script src="../main.js"></script>
+</body>
+</html>
